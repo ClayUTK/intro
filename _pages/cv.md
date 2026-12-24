@@ -21,10 +21,8 @@ redirect_from:
 
 # Experience
 **Internship, Power System Modeling, Tesla** (through Apr. 2027)
-* Develop power system models, with a focus on battery energy storage systems (BESS), in both the EMT (PSCAD) and RMS (PowerFactory, PSS®E) domains.
-* Work on inverter-based resource (IBR) modeling and control.
-* Benchmark and debug simulation models.
-* Automate power system simulation workflows across PSCAD, PowerFactory, and PSS®E.
+* Develop EMT (PSCAD) and RMS (PowerFactory, PSS®E) models of battery energy storage systems (BESS), including inverter-based resource (IBR) controls.
+* Benchmark and debug simulation models, and automate simulation workflows across all three platforms.
 
 # Education
 * Ph.D. in Electrical Engineering, University of Tennessee, Knoxville, Aug. 2024 - Present
