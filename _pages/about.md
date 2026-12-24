@@ -49,6 +49,4 @@ Hello, I am Jiahui (Clay) Yang, a Ph.D. student in Electrical Engineering at the
 
 - Published “Real-Time D-PMU Data Compression for Edge Computing Devices in Digital Distribution Networks” in **IEEE Transactions on Power Systems**, proposing a real-time PMU data compression framework validated using both field and simulated data under normal and fault conditions. 🎉
 
-## 2022 🐅
-
 - Published “Two-Stage Data Compression Method for Edge Computing Devices in Distribution Networks” in Power System Technology, introducing an efficient two-stage compression approach for distribution-level measurement data. 🎉
