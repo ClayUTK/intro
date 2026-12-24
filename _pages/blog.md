@@ -3,8 +3,6 @@ layout: archive
 #title: "CV"
 permalink: /blog/
 author_profile: true
-redirect_from:
-  - /resume
 ---
 
 {% include base_path %}

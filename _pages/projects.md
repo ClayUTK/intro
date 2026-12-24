@@ -3,26 +3,21 @@ layout: archive
 #title: "Projects"
 permalink: /projects/
 author_profile: true
-redirect_from:
-  - /resume
 ---
  
 {% include base_path %}
  
-# 1.	Design and Development of PMU Hardware and Software (Real-Time PMU System)
-*	Managed and maintained the FNET/GridEye wide-area monitoring system under the supervision of Dr. Yilu Liu, supporting field deployment and system reliability.
-*	Gained hands-on experience with PMU and waveform measurement hardware (ADC sampling, GPS/PPS timing, FNET protocol & IEEE Standard C37.118-compliant data transmission). 
-*	Implemented and optimized synchrophasor estimation for real-time embedded platforms.
-*	Debugged and resolved system-level issues across new PMU hardware, timing, and frequency estimation, such as PCB hardware bring-up challenges, DFT timing shift, and GPS/PPS timing.
+# 1. FNET/GridEye Power System Monitoring (UTK & ORNL)
+* Led the development, deployment, and maintenance of hundreds of PMUs across the U.S. and internationally under the supervision of Dr. Yilu Liu, using FnetServer and OpenPDC.
+* Worked across PMU and waveform measurement hardware, including PCB design and manufacturing, ADC sampling, GPS/PPS timing, and IEEE C37.118-compliant data transmission.
+* Upgraded and implemented real-time frequency and synchrophasor estimation algorithms.
+* Used LLM APIs to build a device-management web portal (unit metadata, ticketing, status dashboard, data-quality checks) and an automated email assistant for support workflows.
+* Evaluated P-class and M-class PMUs for 0.1–30 Hz oscillation detection.
 
-# 2.	Design of a New High-Precision Timing Source (FPGA + ADC + PPS)
-*	Used a signal generator to emulate pulsar profiles and employed a high-rate ADC for sampling.
-*	Developed FPGA firmware to process raw samples in real time and stream high-throughput data to a server over a 10-GbE interface and PF_RING package.
-*	Applied polyphase filter bank processing, folding, and period estimation to extract pulsar period and calibrate the local oscillator, generating a highly accurate PPS output synchronized to GPS.
+# 2. Pulsar Signal-based High-Precision Timing Source
+* Developed an FPGA pipeline in Simulink to process high-rate ADC samples in real time and stream data over a 10-GbE interface with PF_RING, using Python and C++.
+* Developed polyphase filter bank, folding, and period estimation algorithms to extract the pulsar period, generate a PPS synchronized to GPS, and distribute timing via White Rabbit.
 
-# 3.	Key technologies of digital power grid (edge computing + data compression) 
-*	Collaborated with China Southern Power Grid on the design of edge-computing devices for distribution grids, supporting integrated monitoring, protection, control, and PMU capabilities.
-*	Worked with container-based embedded infrastructure enabling modular deployment.
-*	Designed and implemented real-time PMU data compression algorithms achieving high accuracy and high compression ratio for large-scale data transmission and storage.
-
-
+# 3. Key Technologies of Digital Power Grid
+* Collaborated with China Southern Power Grid to develop edge-computing devices for distribution grids, including containerized data compression and local voltage-control apps.
+* Designed and implemented real-time PMU data compression algorithms achieving high accuracy and high compression ratio for large-scale data transmission and storage.
