@@ -7,11 +7,13 @@ redirect_from:
   - /about.html
 ---
 
-Hello, I am Jiahui (Clay) Yang, a Ph.D. student in Electrical Engineering at the University of Tennessee, Knoxville, advised by Dr. Yilu Liu. My research focuses on wide-area power system monitoring, with an emphasis on PMU hardware–algorithm co-design, frequency and synchrophasor estimation, oscillation detection, and high-precision timing and synchronization. I work on the FNET/GridEye project, supporting PMU deployments across the U.S. and internationally, and on FPGA-based timing sources inspired by pulsar signals.
+Hello, I am Jiahui (Clay) Yang, a Ph.D. student in Electrical Engineering at the University of Tennessee, Knoxville, advised by Dr. Yilu Liu. My research focuses on wide-area power system monitoring, with an emphasis on PMU hardware–algorithm co-design, frequency and synchrophasor estimation, oscillation detection, and high-precision timing and synchronization. I work on the FNET/GridEye project, supporting PMU deployments across the U.S. and internationally, and on FPGA-based timing sources inspired by pulsar signals. I am also interning at Tesla through April 2027, working on EMT and RMS modeling of battery energy storage systems and inverter-based resources.
 
 # News
 
 ## 2026 🐎
+
+- Interning at **Tesla** through April 2027, working on power system modeling for battery energy storage systems, inverter-based resource control, and simulation automation. 🎉
 
 - Our letter “[Frequency Response of DFT Phasor Estimation: Impact on Oscillation Observability](https://doi.org/10.1109/TPWRD.2026.3747178)” is available in early access in **IEEE Transactions on Power Delivery**, characterizing how DFT-based phasor estimation affects the oscillations a PMU can observe. 🎉
 
