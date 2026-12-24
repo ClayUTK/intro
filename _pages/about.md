@@ -19,6 +19,8 @@ Hello, I am Jiahui (Clay) Yang, a Ph.D. student in Electrical Engineering at the
 
 - New preprint: “PMU Foundation Model Bridge”, an [open-source tool](https://github.com/wanghaozong88/pmu-fm) that connects live synchrophasor streams to time series foundation models.
 
+- New preprint: “Time Distribution Principle Using Measured Traveling Waves in Power Grid”, on synchronizing time across the grid using traveling waves instead of external time references.
+
 - Two co-authored papers, on sub-synchronous oscillation source localization and on supraharmonic propagation, were published at the 2026 IEEE International Power Modulator and High Voltage Conference (IPMHVC). 🎉
 
 - Published “Enhancing Pulsar-Inspired Timing Performance with Autoencoder Denoising for Smart Grid” in Protection and Control of Modern Power Systems. 🎉
