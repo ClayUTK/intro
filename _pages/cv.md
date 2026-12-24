@@ -9,28 +9,26 @@ redirect_from:
 
 {% include base_path %} 
 
-[Download PDF](https://github.com/ClayUTK/intro/blob/599c35d5e53aa6be753d78063d0292f0bac02b60/files/Jiahui%20Yang_Resume_V4.pdf)
+[Download PDF]({{ base_path }}/files/Jiahui%20Yang_Resume_V4.pdf)
 
 # Research Area
-* Wide-area power system monitoring FNET/GridEye
-* Frequency and phasor estimation algorithms
-* PMU hardware and precision time synchronization
-* embedded edge-computing solutions
-* Real time data compression 
+* Wide-area power system monitoring (FNET/GridEye)
+* Frequency and synchrophasor estimation algorithms
+* Oscillation detection
+* PMU hardware and high-precision time synchronization
+* Embedded edge computing and real-time data compression
 
 # Education
-* Ph.D in Electrical engineering, University of Tennessee, Knoxville, 2024-Present
-* M.S. in Electrical engineering, Tianjin University, 2021-2024
-* B.S. in Electrical engineering and automation, Tianjin University, 2017-2021
+* Ph.D. in Electrical Engineering, University of Tennessee, Knoxville, Aug. 2024 - Present
+* M.S. in Electrical Engineering, Tianjin University, Sep. 2021 - Jul. 2024
+* B.S. in Electrical Engineering and Automation, Tianjin University, Sep. 2017 - Jul. 2021
 
 # Honors & Awards
-• 🏆 R&D 100 Award, 2025 
+* 🏆 R&D 100 Award, 2025
 
 # Skills
-* Programming: C/C++, Python, Matlab, ChatGPT
-* Software: PSSE, PSCAD, Altium/KiCad, Keil, Simulink, Microsoft Office
-* Embedded system: Raspberry Pi, Stm32 (proficient); NodeMcu, OpenMV (familiar); DSP & FPGA (learning)
-* Operating system: Windows, Linux, Mac
-* Cloud server: Amazon EC2, Microsoft Azure, Google Cloud, Altanic
-
- 
+* Programming: LLM API integration, C/C++, Python, MATLAB
+* Modeling & simulation: Simulink, PSS®E, PSCAD
+* Embedded systems: Raspberry Pi, STM32, DSP, FPGA, ESP32, u-blox (GPS), Arduino
+* Software: Altium/KiCad, Keil, Git, Microsoft Office
+* Cloud: AWS, Azure, Google Cloud
