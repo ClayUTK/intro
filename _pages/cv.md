@@ -20,7 +20,7 @@ redirect_from:
 * Embedded edge computing and real-time data compression
 
 # Experience
-**Internship, Power System Modeling, Tesla** (through Apr. 2027)
+**Power System Modeling Intern**, Tesla, Palo Alto, CA, Aug. 2026 - Apr. 2027
 * Develop EMT (PSCAD) and RMS (PowerFactory, PSS®E) models of battery energy storage systems (BESS), including inverter-based resource (IBR) controls.
 * Benchmark and debug simulation models, and automate simulation workflows across all three platforms.
 
